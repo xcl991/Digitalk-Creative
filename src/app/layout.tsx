@@ -44,6 +44,7 @@ export default function RootLayout({
     <html lang="en" suppressHydrationWarning>
       <head>
         <meta name="facebook-domain-verification" content="bh9dvjtjepk7ft9d2vy493r8zoodjl" />
+        <meta name="facebook-domain-verification" content="q2yv3kxyl1gek4artyw9dx6xx39qz9" />
       </head>
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased bg-background text-foreground`}
